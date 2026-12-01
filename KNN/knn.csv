@@ -1,0 +1,21 @@
+Movie,Action,Comedy,Romance,Drama,SciFi,Rating,Release_Year
+Avengers Endgame,1,0,0,1,1,8.4,2019
+Iron Man,1,0,0,0,1,7.9,2008
+Thor Ragnarok,1,1,0,0,1,7.9,2017
+Captain America,1,0,0,1,1,7.8,2011
+The Dark Knight,1,0,0,1,0,9.0,2008
+Joker,0,0,0,1,0,8.4,2019
+Titanic,0,0,1,1,0,7.9,1997
+The Notebook,0,0,1,1,0,7.8,2004
+La La Land,0,1,1,1,0,8.0,2016
+Crazy Rich Asians,0,1,1,0,0,6.9,2018
+3 Idiots,0,1,0,1,0,8.4,2009
+PK,0,1,0,1,0,8.1,2014
+Dangal,0,0,0,1,0,8.3,2016
+Interstellar,0,0,0,1,1,8.7,2014
+Inception,1,0,0,1,1,8.8,2010
+The Matrix,1,0,0,0,1,8.7,1999
+Finding Nemo,0,1,0,0,0,8.2,2003
+Toy Story,0,1,0,0,0,8.3,1995
+Frozen,0,1,1,1,1,7.4,2013
+Zootopia,0,1,0,1,0,8.0,2016
